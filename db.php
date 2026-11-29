@@ -5,11 +5,21 @@ $databaseUrl = getenv('DATABASE_URL');
 
 if (!$databaseUrl) {
     http_response_code(500);
-    exit("Database configuration is missing.");
+    header('Content-Type: application/json');
+    echo json_encode([
+        'success' => false,
+        'message' => 'Database configuration is missing.'
+    ]);
+    exit;
 }
 
 try {
     $url = parse_url($databaseUrl);
+
+    if (!$url || empty($url['host']) || empty($url['user']) ||
+        !isset($url['pass']) || empty($url['path'])) {
+        throw new RuntimeException('Invalid database URL.');
+    }
 
     $host = $url['host'];
     $port = $url['port'] ?? 5432;
@@ -24,7 +34,6 @@ try {
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
     ]);
 
-    // Create the contact table if it doesn't exist.
     $pdo->exec("
         CREATE TABLE IF NOT EXISTS contact_messages (
             id SERIAL PRIMARY KEY,
@@ -39,6 +48,13 @@ try {
 
 } catch (Throwable $e) {
     error_log("Database error: " . $e->getMessage());
+
     http_response_code(500);
-    exit("Database connection failed.");
+    header('Content-Type: application/json');
+
+    echo json_encode([
+        'success' => false,
+        'message' => 'Database connection failed.'
+    ]);
+    exit;
 }

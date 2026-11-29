@@ -1,0 +1,487 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board Members — Kanti Student Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-blue': '#EAF6FF',
+        'primary-blue': '#4DA6E8',
+        'dark-blue': '#174A78',
+        'club-white': '#FFFFFF',
+        'ink-text': '#263746',
+        'success': '#1B6B46',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E5',
+        'on-success-container': '#0E3F28',
+        'warning': '#805600',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDB',
+        'on-warning-container': '#442B00',
+        'light-primary': '#174A78',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4DA6E8',
+        'light-on-primary-container': '#00395A',
+        'light-secondary': '#44617B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAF6FF',
+        'light-on-secondary-container': '#174A78',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#263746',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF6FF',
+        'light-surface-container': '#DCEEFB',
+        'light-surface-container-high': '#CCE5FF',
+        'light-on-surface': '#263746',
+        'light-surface-variant': '#EAF1FC',
+        'light-on-surface-variant': '#404850',
+        'light-outline': '#707881',
+        'light-outline-variant': '#CBD8E6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-club-white text-ink-text font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-50 bg-club-white border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <a href="index.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue rounded-md">
+            <div class="w-10 h-10 rounded-md bg-light-blue border border-light-outline-variant flex items-center justify-center text-dark-blue shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <img src="logo.webp" alt="logo">
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-blue leading-none">Kanti Student Club</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Learn • Lead • Grow</span>
+            </div>
+          </a>
+
+          <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
+            <a href="index.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Home</a>
+            <a href="AboutUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">About Us</a>
+            <a href="ProgramsEvents.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Programs &amp; Events</a>
+            <a href="BoardMembers.html" aria-current="page" class="px-4 py-2 rounded-full bg-light-blue text-dark-blue font-label text-label-md transition-colors duration-state-change">Board Members</a>
+            <a href="Notices.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Notices</a>
+            <a href="ContactUs.html" class="px-4 py-2 rounded-full text-ink-text hover:bg-light-blue hover:text-dark-blue font-label text-label-md transition-colors duration-state-change">Contact Us</a>
+          </nav>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-blue text-dark-blue hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-light-outline-variant flex flex-col gap-1">
+          <a href="index.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Home</a>
+          <a href="AboutUs.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">About Us</a>
+          <a href="ProgramsEvents.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Programs &amp; Events</a>
+          <a href="BoardMembers.html" aria-current="page" class="px-4 py-2.5 rounded-md bg-light-blue text-dark-blue font-label text-label-md">Board Members</a>
+          <a href="Notices.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Notices</a>
+          <a href="ContactUs.html" class="px-4 py-2.5 rounded-md text-ink-text hover:bg-light-blue font-label text-label-md">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Page Title & President Highlight -->
+      <section class="bg-light-blue py-12 md:py-16 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="inline-flex rounded-full bg-club-white border border-light-outline-variant px-4 py-1 font-label text-label-md text-dark-blue mb-3">Executive Committee 2026–2027</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-blue">Meet Our Board Members.</h1>
+            <p class="font-body text-body-lg text-ink-text mt-2 text-pretty">Dedicated student leaders working together to serve our campus community.</p>
+          </div>
+
+          <!-- President Prominent Card -->
+          <div class="max-w-3xl mx-auto">
+            <article class="bg-club-white rounded-xl border border-primary-blue shadow-md p-6 md:p-8 flex flex-col sm:flex-row items-center gap-6 md:gap-8">
+              <img src="1000001488.jpg" alt="Alija Pokharel, President of Kanti Student Club" class="w-36 h-36 md:w-44 md:h-44 rounded-full object-cover border-4 border-light-blue shadow-sm shrink-0">
+              <div class="flex flex-col gap-3 text-center sm:text-left">
+                <span class="inline-flex self-center sm:self-start rounded-full bg-light-primary text-light-on-primary px-4 py-1 font-label text-label-md">President</span>
+                <h2 class="font-headline text-headline-md text-dark-blue">Alija Pokharel</h2>
+                <p class="font-body text-body-md text-ink-text text-pretty">
+                  Leads the club, guides all members, and makes important decisions for student-led initiatives.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Board Members -->
+      <section class="bg-club-white py-14 md:py-16 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-8">
+            <h2 class="font-headline text-headline-md text-dark-blue">Board Members</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Vice President, Secretary, IT Co-ordinator, Assistant Treasurer, and Club Members.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Vice President -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="photo-763.jpg" alt="Mr. Yugal Panthi, Vice President" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Vice President</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Mr. Yugal Panthi</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Helps lead the club and supports important organizational decisions.</p>
+              </div>
+            </article>
+
+            <!-- Secretary -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkojExUjvSQFYe1Zs_ddSngep2UsxAoEX2qRHj8ahFpOiJ2OgBPDlcJF7KMQr56PsKLoduyDz29ahrOui2h1zooX4VLB0_w_c3tEGS_cYR2cxXm-X76g2voRjIConCn2hCDH66icQAxbCWLbwo2J6JfrVw_Mi46zIigsE0cU-zTHZiIyai4rmTOHRC65gqyH4rjQf97HE5b9loW9Qz5YjhrtPVEeJ8YHsHQz4uJB_i1ELzzM-SsP14ljimdGo6" alt="Aayush Neupane, Secretary" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Vice President</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Shreedhar Rijal</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Dedicated to promoting student leadership, creativity, collaboration, and meaningful engagement while playing an active role in organizing programs.</p>
+              </div>
+            </article>
+
+            <!-- IT Co-ordinator -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="1000008390.jpg" alt="Aayush Neupane , Secretary" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Secretary</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Aayush Neupane</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Dedicated to promoting student leadership, creativity, collaboration, and meaningful engagement while playing an active role in organizing programs.</p>
+              </div>
+            </article>
+
+            <!-- Assistant Treasurer -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoPw-eGxXx5v746PTKJ1mZvPuqDGx3vHTR0zqbAaNCLjLgnO90TXYt5lOCvrKTpLzgzziYAqM-z2aWQv7teC9nEVIWE1lHEOxPDpA0KtdLtD6fzqSHZBg3GjVgtafpJspGpbm3K7-sUXFWJfqbsuDyxusFr39Kqj8zJVR_LWActY09zemorWOCy7Rx1S2sEtR4nKAkkvqpE6nIqL9CyFeo742sa5MNVVohZtytZViUrsoLjpAlvNrP1g" alt="Manjeeta Koirala, Assistant Treasurer" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Assistant Treasurer</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Manjeeta Koirala</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Fueling creativity, teamwork, and positive energy across our school community.</p>
+              </div>
+            </article>
+
+            <!-- Member: Jiban Aryal -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI_K-BGQjKl00vDA3vLkXCKpxQDNbovx5WDTQqSCrDbJW2GCr4uFedUY4d4nyRg78Pu6-B_qpLqwDEzAsT8kqibFuCCv4bk5B2AVT2evx7nzzuz7-BwAWFj998-rsfTI9owpaDzhrya74GNkpz4rsjkii0Pqp9jEMr3oBVYQMG2YDUa1wgP8qROjtMzoV5BrHDDx7T1b-a6-E8QxOnGBTGkoEuFRJEbgJBL1YTD-xwrHXwdOed" alt="Jiban Aryal, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Jiban Aryal</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Maintains official meeting minutes, member rosters, and club notice publications.</p>
+              </div>
+            </article>
+
+            <!-- Member: Sital Pun -->
+            <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8uxZ5B8PbjvY9Qqq8H83NqR9NbqVhnmmK6s38d_bnCmiAxfOZo0qmFWUsuLWw7nlb9_mR0THl_x51fKUBQyKrDVXaSuRaTmIh5JG35Tx16fUVNvJlVVevLE51PzVPmEcvZimC1YuU4uhSs3lBxGp7hiSQQI_sF6gAk_z_1KdLgr_petWD2DtZq4u84r7sDR0Nz-S_QYr39BiXOYdlZvqsGXFHdRmb_OAVVU88KBCh3sqAl7A20UyQLg" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="1000044978.jpg" alt="Jeevan Aryal, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Jeevan Aryal</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+             <article class="bg-light-blue rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="image (1).png" alt="Sital Pun, Member" class="w-28 h-28 rounded-full object-cover border-2 border-club-white shadow-sm">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-club-white border border-light-outline-variant text-dark-blue px-3 py-0.5 font-label text-label-md">Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Sital Pun</h3>
+                <p class="font-body text-body-sm text-ink-text text-pretty">Actively participates in club activities, supports events and programs, contributes ideas, and collaborates with members.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Members & Other Board Members -->
+      <!-- <section class="bg-light-blue py-14 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-8">
+            <h2 class="font-headline text-headline-md text-dark-blue">Executive Members &amp; Wing Leads</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Coordinating programs, community outreach, media, and student engagement.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch"> -->
+            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbMAEt1FmZs3Qa2dl9nh3hG2eUfecwDbM4QBjKoRPlMBH6LxTYI07ClDtLEXwPedWh0l5VC6ii9BjvAlEw16W9rbc36XCSF6BOQdvUJVNaU4LhKpp8b0rxAdEH5IJOI0aMXvQ76ZwQ_pnlOpGrF6lJ8mMgTr0CNCjfDJROgumyHjNMUOwxlQJB5xL87zzMCopbDKM_fyemNVDdBKxPPuPszu7FIkt1SfV8kqBrwp4SPz7RmTg" alt="Bibek Karki, Executive Member" class="w-24 h-24 rounded-full object-cover border-2 border-light-blue">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Executive Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Bibek Karki</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Programs &amp; Workshops Coordinator</p>
+                <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Designs hands-on tech expos, coding clinics, and peer study circles.</p>
+              </div>
+            </article> -->
+<!-- 
+            <article class="bg-club-white rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3ndzSuRIhMQewQ46bIjyYxdUq0eAXNrDu0f_631CP3yXL4AVg7uaid-kRHdPOsOqUyyhpp5dSPUm4394ey6qnILVR7LH7b5VOIk2yHtBiYeCIj1W-EPhEGbBJnpI1W8faB8FovYbxW41Ja7Vo8UCy8Z0l0JFYWJNU_MuxbFHwkDo0sUA75d6MhHv4cVy8WTYqi7MkeK8Wn3BISVIIw1eWJYJopywAGrdtysDiBfhMFa87BR6S" alt="Anjali Tamang, Executive Member" class="w-24 h-24 rounded-full object-cover border-2 border-light-blue">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Executive Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Anjali Tamang</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Community Outreach Lead</p>
+                <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Organizes winter book drives, neighborhood cleanups, and volunteer teams.</p>
+              </div>
+            </article> -->
+
+            <!-- <article class="bg-club-white rounded-lg border border-light-outline-variant p-6 flex flex-col items-center text-center gap-4 h-full shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI_K-BGQjKl00vDA3vLkXCKpxQDNbovx5WDTQqSCrDbJW2GCr4uFedUY4d4nyRg78Pu6-B_qpLqwDEzAsT8kqibFuCCv4bk5B2AVT2evx7nzzuz7-BwAWFj998-rsfTI9owpaDzhrya74GNkpz4rsjkii0Pqp9jEMr3oBVYQMG2YDUa1wgP8qROjtMzoV5BrHDDx7T1b-a6-E8QxOnGBTGkoEuFRJEbgJBL1YTD-xwrHXwdOed" alt="Dipesh Poudel, Executive Member" class="w-24 h-24 rounded-full object-cover border-2 border-light-blue">
+              <div class="flex flex-col gap-1.5 flex-1">
+                <span class="inline-flex self-center rounded-full bg-light-blue text-dark-blue px-3 py-0.5 font-label text-label-md">Executive Member</span>
+                <h3 class="font-title text-title-lg text-dark-blue mt-1">Dipesh Poudel</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Media &amp; Communications Lead</p>
+                <p class="font-body text-body-sm text-ink-text mt-1 text-pretty">Leads event photography, poster design, and club social channels.</p>
+              </div>
+            </article> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-dark-blue text-club-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="flex flex-col gap-4">
+            <a href="../home/Home.html" class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-md bg-club-white flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <img src="logo.webp" alt="logo">
+                </svg>
+              </div>
+              <span class="font-headline text-headline-sm text-club-white">Kanti Student Club</span>
+            </a>
+            <p class="font-body text-body-sm text-light-blue text-pretty">
+              Stay connected, share your ideas, participate in activities, and let&#39;s grow together through teamwork, creativity, and leadership.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Quick Links</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-blue">
+              <li><a href="index.html" class="hover:text-primary-blue transition-colors">Home</a></li>
+              <li><a href="AboutUs.html" class="hover:text-primary-blue transition-colors">About Us</a></li>
+              <li><a href="ProgramsEvents.html" class="hover:text-primary-blue transition-colors">Programs &amp; Events</a></li>
+              <li><a href="BoardMembers.html" class="hover:text-primary-blue transition-colors">Board Members</a></li>
+              <li><a href="Notices.html" class="hover:text-primary-blue transition-colors">Notices</a></li>
+              <li><a href="ContactUs.html" class="hover:text-primary-blue transition-colors">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Contact Information</h3>
+            <ul class="flex flex-col gap-3 font-body text-body-sm text-light-blue">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">location_on</span>
+                <span>Kanti Secondary School, Butwal-04, Rupandehi</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">mail</span>
+                <a href="mailto:kantistudentclub0503@gmail.com" class="hover:text-primary-blue transition-colors">kantistudentclub0503@gmail.com</a>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <!-- <span class="material-symbols-outlined text-primary-blue text-title-md shrink-0" aria-hidden="true">schedule</span>
+                <span>Sun – Fri, 10:00 AM – 4:00 PM</span> -->
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-title text-title-md text-club-white mb-4">Connect With Us</h3>
+            <div class="flex flex-col gap-2.5">
+              <!-- <a href="https://m.me/kantistudentclub" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>Messenger</span>
+              </a> -->
+              <a href="mailto:kantistudentclub0503@gmail.com" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                <span>Gmail</span>
+              </a>
+              <a href="https://instagram.com/kantistudentclub" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-light-surface-container-low/10 border border-primary-blue/40 text-club-white hover:bg-primary-blue hover:text-dark-blue font-label text-label-md transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-primary-blue/30 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-sm text-light-blue">
+          <p>© 2026 Kanti Student Club. All rights reserved.</p>
+          <p>Together we learn, lead, grow, and make a difference.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Photo-Only Lightbox -->
+  <div id="photo-lightbox" class="hidden fixed inset-0 z-50 bg-dark-blue/85 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button id="lightbox-close" type="button" aria-label="Close photo" class="fixed top-4 right-4 w-11 h-11 rounded-full bg-club-white text-dark-blue shadow-md flex items-center justify-center hover:bg-light-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-blue transition-colors">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+    </button>
+    <img id="lightbox-img" src alt class="max-w-full max-h-[901px] object-contain rounded-lg shadow-xl" data-stitch-vh="max-h-[901px]===max-h-[88vh]">
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    const lightbox = document.getElementById('photo-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+    if (lightbox && lightboxImg) {
+      document.querySelectorAll('main img').forEach((img) => {
+        img.classList.add('cursor-pointer');
+        img.addEventListener('click', (e) => {
+          e.stopPropagation();
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt || '';
+          lightbox.classList.remove('hidden');
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.add('hidden');
+        lightboxImg.src = '';
+      };
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+          closeLightbox();
+        }
+      });
+    }
+  </script>
+
+
+</body></html>
